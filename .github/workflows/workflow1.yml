@@ -1,0 +1,20 @@
+# .github/workflows/workflow1.yml
+
+name: Hello World
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  demo:
+    name: Demo Job
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Greetings
+        run: echo "Hello, world!"
